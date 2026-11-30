@@ -47,7 +47,7 @@ To separate confidential internal operations from transparent public verificatio
 
 - **Free Discovery & Self-Hosted Readiness (`0 EUR`):**
   - Run an instant public endpoint diagnostic at [`https://vantages.app/scan`](https://vantages.app/scan).
-  - Explore governed plugins, tools, models, and Living Passports in the Atlas at [`https://vantages.app/plugins`](https://vantages.app/plugins) and [`https://vantages.app/showcase`](https://vantages.app/showcase).
+  - Install **`@vantages/acta-seals`** (`r_wrlaqngqttpwu6wv`, free Acta Gate + optional PQC Seals) from the EmDash Store at [`https://vantages.app/plugins/acta-seals`](https://vantages.app/plugins/acta-seals) for self-hosted EmDash CMS deployments, and inspect governed software, Master Sigil Archive certificates (`/showcase/<app_id>-sigil`), and live 90-day conformity signals (`/roadmap/<app_id>/`).
   - Browse the 55 multi-jurisdiction Cookbook recipes and Live Case Board at [`https://vantages.app/bot`](https://vantages.app/bot).
 - **48h AIActs Evidence Review (`EUR 850`):**
   - Launch a dedicated **Acta Room** mandate at [`https://vantages.app/evidence-review`](https://vantages.app/evidence-review) for structured dossier review (`E1_INTAKE .. E6_HANDOVER`), four-eyes Article 14 human oversight signoff by an accredited Chamber (`Role >= 40`), and dual-signature PQC sealing (`Ed25519 + NIST FIPS 204 ML-DSA-65`).
